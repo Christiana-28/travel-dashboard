@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Dashboard Professional</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="main-header">
+            <div class="header-content">
+                <h1>🌍 Travel<span>Dashboard</span></h1>
+                <div class="selector-wrapper">
+                    <label>Elige tu destino:</label>
+                    <select id="city-select">
+                        <option value="" disabled selected>Selecciona una ciudad...</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main id="dashboard" class="dashboard-content hidden">
+            <section class="card hero-card">
+                <div class="hero-body">
+                    <div class="hero-text">
+                        <h2 id="resum-titol">Barcelona, España</h2>
+                        <p id="resum-moneda">Moneda: EUR</p>
+                    </div>
+                    <div class="hero-temp" id="resum-clima">17.2°C</div>
+                </div>
+            </section>
+
+            <div class="details-grid">
+                <article class="card info-card">
+                    <div class="card-header">
+                        <h3>🌤️ Estado del Tiempo</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="big-stat">
+                            <span id="temp-val">--</span><small>°C</small>
+                        </div>
+                        <p class="status-label">Probabilidad: <strong id="rain-val">--</strong></p>
+                        <div class="recommendation" id="recomanacio-text">--</div>
+                    </div>
+                </article>
+
+                <article class="card info-card">
+                    <div class="card-header">
+                        <h3>💱 Conversor de Divisa</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="currency-input">
+                            <input type="number" id="eur-input" value="100">
+                            <span>EUR (€)</span>
+                        </div>
+                        <div class="conversion-output">
+                            <p>Equivale a:</p>
+                            <h2 id="conversion-result">--</h2>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
