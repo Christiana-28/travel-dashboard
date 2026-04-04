@@ -121,6 +121,23 @@ select {
     font-weight: 600; 
     margin-bottom: 10px; 
 }
+
+.weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.temp-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.rain-text {
+    font-size: 1rem;
+    color: var(--text-muted);
+}
+
 .big-stat small { 
     font-size: 1.5rem; 
     color: var(--accent); 
