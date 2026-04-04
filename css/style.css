@@ -117,8 +117,8 @@ select {
 }
 
 .big-stat { 
-    font-size: 4rem; 
-    font-weight: 700; 
+    font-size: 2.5rem; 
+    font-weight: 600; 
     margin-bottom: 10px; 
 }
 .big-stat small { 
