@@ -32,21 +32,43 @@ citySelect.addEventListener('change', async (e) => {
     const cityRate = rate.rates[city.currency];
 
     // Rellenar UI
-    document.getElementById('resum-titol').textContent = `${city.name}, ${city.country}`;
-    document.getElementById('resum-clima').textContent = `${temp}°C`;
-    document.getElementById('resum-moneda').textContent = `Moneda: ${city.currency}`;
-    
-    document.getElementById('temp-val').textContent = temp;
-    document.getElementById('rain-val').textContent = rain < 20 ? "☀️ Despejado" : "🌧️ Posible lluvia";
-    
-    const recText = document.getElementById('recomanacio-text');
-    recText.textContent = temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : "🧥 Lleva algo de abrigo.";
+document.getElementById('resum-titol').textContent = `${city.name}, ${city.country}`;
+document.getElementById('resum-clima').textContent = `${temp}°C`;
+document.getElementById('resum-moneda').textContent = `Moneda: ${city.currency}`;
 
-    const updateConv = () => {
-        const val = eurInput.value || 0;
-        document.getElementById('conversion-result').textContent = `${(val * cityRate).toFixed(2)} ${city.currency}`;
-    };
-    
-    updateConv();
-    eurInput.oninput = updateConv;
-});
+document.getElementById('temp-val').textContent = temp;
+
+// Rain logic (3 levels)
+let rainText;
+if (rain <= 20) {
+    rainText = "☀️ Despejado";
+} else if (rain <= 50) {
+    rainText = "🌦️ Posible lluvia";
+} else {
+    rainText = "🌧️ Alta probabilidad de lluvia";
+}
+document.getElementById('rain-val').textContent = rainText;
+
+// Recommendation
+const recText = document.getElementById('recomanacio-text');
+let message;
+
+if (temp > 22) {
+    message = "🕶️ Hace buen tiempo para pasear.";
+} else if (temp > 15) {
+    message = "🙂 Clima agradable.";
+} else {
+    message = "🧥 Lleva algo de abrigo.";
+}
+
+recText.textContent = message;
+
+// Conversion
+const updateConv = () => {
+    const val = parseFloat(eurInput.value) || 0;
+    document.getElementById('conversion-result').textContent =
+        `${(val * cityRate).toFixed(2)} ${city.currency}`;
+};
+
+updateConv();
+eurInput.oninput = updateConv;
