@@ -37,9 +37,16 @@ citySelect.addEventListener('change', async (e) => {
     document.getElementById('resum-moneda').textContent = `Moneda: ${city.currency}`;
     
     document.getElementById('temp-val').textContent = temp;
-    document.getElementById('rain-val').textContent =
-        rain < 20 ? "☀️ Despejado" : "🌧️ Posible lluvia";
-    
+let rainText;
+if (rain <= 20) {
+    rainText = "☀️ Despejado";
+} else if (rain <= 50) {
+    rainText = "🌦️ Posible lluvia";
+} else {
+    rainText = "🌧️ Alta probabilidad de lluvia";
+}
+
+document.getElementById('rain-val').textContent = rainText;
     const recText = document.getElementById('recomanacio-text');
     recText.textContent =
         temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : "🧥 Lleva algo de abrigo.";
