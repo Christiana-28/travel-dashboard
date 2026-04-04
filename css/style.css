@@ -79,7 +79,7 @@ select {
 
 /* Hero Card (Resumen) */
 .hero-card { 
-   background: linear-gradient(135deg, #10b981, #34d399);
+   background: linear-gradient(135deg, #1e293b, #0f172a);
     color: white; 
 }
 .hero-body { 
