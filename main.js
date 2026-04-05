@@ -39,17 +39,17 @@ citySelect.addEventListener('change', async (e) => {
     document.getElementById('temp-val').textContent = temp;
 let rainText;
 if (rain <= 20) {
-    rainText = `🧣 Recuerda llevar chaqueta: en ${city.name} hace frío.`
+    rainText = "Despejado";
 } else if (rain <= 50) {
-    rainText = "🌦️ Posible lluvia";
+    rainText = "Posible lluvia";
 } else {
-    rainText = "🌧️ Alta probabilidad de lluvia";
+    rainText = "Alta probabilidad de lluvia";
 }
 
 document.getElementById('rain-val').textContent = rainText;
     const recText = document.getElementById('recomanacio-text');
     recText.textContent =
-        temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : "🧥 Lleva algo de abrigo.";
+        temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : "Lleva algo de abrigo.";
 
     const updateConv = () => {
         const val = parseFloat(eurInput.value) || 0;
