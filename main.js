@@ -49,7 +49,7 @@ if (rain <= 20) {
 document.getElementById('rain-val').textContent = rainText;
     const recText = document.getElementById('recomanacio-text');
     recText.textContent =
-        temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : "Lleva algo de abrigo.";
+        temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : `Recuerda llevar chaqueta: en ${city.name} hace frío.`;
 
     const updateConv = () => {
         const val = parseFloat(eurInput.value) || 0;
