@@ -39,7 +39,7 @@ citySelect.addEventListener('change', async (e) => {
     document.getElementById('temp-val').textContent = temp;
 let rainText;
 if (rain <= 20) {
-    rainText = "☀️ Despejado";
+    rainText = " Recuerda llevar chaqueta: en ${city.name} hace frío.";
 } else if (rain <= 50) {
     rainText = "🌦️ Posible lluvia";
 } else {
