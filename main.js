@@ -39,17 +39,17 @@ citySelect.addEventListener('change', async (e) => {
     document.getElementById('temp-val').textContent = temp;
 let rainText;
 if (rain <= 20) {
-    rainText = "Despejado";
+    rainText = "☀️ Sin lluvia";
 } else if (rain <= 50) {
-    rainText = "Posible lluvia";
+    rainText = "🌦️ Posibles precipitaciones";
 } else {
-    rainText = "Alta probabilidad de lluvia";
+    rainText = "🌧️ Probable lluvia";
 }
 
 document.getElementById('rain-val').textContent = rainText;
     const recText = document.getElementById('recomanacio-text');
     recText.textContent =
-        temp > 18 ? "🕶️ ¡Día perfecto para pasear!" : `Recuerda llevar chaqueta: en ${city.name} hace frío.`;
+        temp > 18 ? " ¡Día perfecto para pasear!" : `Recuerda llevar chaqueta: en ${city.name} hace frío.`;
 
     const updateConv = () => {
         const val = parseFloat(eurInput.value) || 0;
