@@ -77,7 +77,7 @@ select {
     box-shadow: 0 10px 25px -5px rgba(0,0,0,0.04), 0 8px 10px -6px rgba(0,0,0,0.04);
 }
 
-/* Hero Card (Resumen) */
+/* Hero Card */
 .hero-card { 
     background: linear-gradient(135deg, #1e293b, #0f172a);
     color: white; 
@@ -102,11 +102,12 @@ select {
     color: white; 
 }
 
-/* Details Grid (Lado a lado) */
-.details-grid { 
-    display: grid; 
-    grid-template-columns: 1fr 1fr; 
-    gap: 30px; }
+/* Details Grid */
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px; 
+}
 
 .info-card h3 { 
     font-size: 0.9rem; 
@@ -171,7 +172,7 @@ input[type="number"] {
     font-size: 3rem; color: #10b981; 
     margin-top: 10px; }
 
-/* Animación entrada */
+
 @keyframes fadeIn { 
     from { opacity: 0; 
         transform: translateY(10px); 
@@ -181,11 +182,12 @@ input[type="number"] {
     } 
 }
 
-/* Mobile First: En móviles todo es una sola columna */
+/* Mobile First*/
 @media (max-width: 768px) {
-    .details-grid { 
-        grid-template-columns: 1fr; 
+    .details-grid {
+        grid-template-columns: 1fr;
     }
+
     .hero-body { 
         flex-direction: column; 
         text-align: center; 
