@@ -12,7 +12,7 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que permite consultar in
 ##  Tecnologías usadas
 
 - HTML5
-- CSS3 (Responsive / Mobile First)
+- CSS3 
 - JavaScript (Vanilla)
 - Fetch API
 - Async / Await
@@ -24,7 +24,6 @@ Aplicación web desarrollada con HTML, CSS y JavaScript que permite consultar in
 
 ##  Diseño
 
-- Mobile First
 - Responsive (adaptado a móvil y escritorio)
 - Interfaz clara con cards
 
